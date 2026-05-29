@@ -1,0 +1,298 @@
+body {
+  margin: 0;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+}
+html, body {
+  overflow-x: hidden;
+}
+#navbar {
+  background-color: #ffaf42;
+  height: 80px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  gap: 40px;
+  z-index: 2;
+}
+#button-div {
+  display: flex;
+  justify-content: space-around;
+  background-color: #ffaf42;
+  gap: 60px;
+  height: 80px;
+}
+.buttons {
+  width: 128px;
+  font-size: 24px;
+  border: 0;
+  user-select: none;
+  background-color: #ffaf42;
+  transition: background-color 0.3s ease-in-out;
+}
+.buttons:hover {
+  background-color: #ff990f;
+}
+#minilogo {
+  background-color: #ffaf42;
+  font-size: xx-large;
+  user-select: none;
+}
+#flag {
+  height: 80px;
+}
+#contact {
+  background-color: #6d7560;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: auto;
+}
+#vh1 {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  height: 100vh;
+  background-color: white;
+  justify-content: center;
+  align-items: center;
+
+  background-image: url("images/school1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 1;
+}
+#vh1::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), #e0983a);
+}
+#reg-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: xx-large;
+  background-color: #10b981;
+  width: 300px;
+  height: 80px;
+  border-radius: 7.5px;
+  border: 0;
+  user-select: none;
+  transition: background-color 0.2s ease-in-out;
+}
+#reg-button:hover {
+  background-color: #34d399;
+}
+#vh2 {
+  height: 100vh;
+  background-color: #e0983a;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
+#vh3 {
+  height: 190vh;
+  background-color: #e0983a;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+#vh3_header {
+   font-size: 30px;
+}
+#logo {
+  font-size: 100px;
+  color: yellow;
+  font-weight: bold;
+  user-select: none;
+}
+.desc1 {
+  height: 540px;
+  background-color: #c77e1f;
+  border-radius: 20px;
+  padding: 20px;
+  width: 350px;
+}
+.desc2 {
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  width: 850px;
+}
+.px20 {
+  font-size: 20px;
+}
+.px20-1 {
+  font-size: 20px;
+  margin-right: auto;
+}
+#main_content.home_page {
+  background-color: white;
+}
+#main_content.contact_page {
+  display: flex;
+  background-color: #e0983a;
+  gap: 20px;
+  margin: 0;
+  padding-top: 90px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+#main_content.gallery_page {
+  display: flex;
+  background-color: #e0983a;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+.column {
+  display: flex;
+  flex-direction: column;
+  width: 50vw;
+  gap: 20px;
+  flex: 1;
+}
+.contact-holder {
+  display: flex;
+  flex-direction: column;
+  font-size: 24px;
+  gap: 10px;
+}
+.photos {
+  height: 180px;
+  width: 180px;
+  border-radius: 90px;
+}
+.contacts {
+  width: auto;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border-radius: 20px;
+  gap: 80px;
+  background-color: #c77e1f;
+}
+#soon {
+  font-size: 60px;
+}
+* {
+  box-sizing: border-box;
+}
+
+
+@media (max-width:768px) {
+   #flag {
+      display: none;
+   }
+   #minilogo {
+      display: none;
+   }
+   #questions {
+      display: none;
+   }
+   #soon {
+      font-size: 30px;
+   }
+   .px20, .px20-1 {
+      overflow-wrap: break-word;
+      word-break: break-word;
+   }
+   #button-div {
+      gap: 16px;
+      justify-content: space-around;
+      width: 100%;
+      padding-left: 8px;
+      padding-right: 8px;
+      height: 60px;
+   }
+   #navbar {
+      width: 100%;
+      justify-content: center;
+      align-items: center;
+      height: 60px;
+   }
+   .buttons {
+      width: 92px;
+      font-size: 18px;
+   }
+   #vh1 {
+      background-position: center top;
+   }
+   #vh2 {
+      flex-direction: column;
+      height: auto;
+      gap: 30px;
+   }
+   #vh3 {
+      height: auto;
+   }
+   #vh3_header {
+      font-size:28px;
+   }
+   .desc2 {
+      width: 100%;
+   }
+   #logo {
+      font-size: 45px;
+   }
+   #reg-button {
+      font-size: 24px;
+      height: 60px;
+      width: 225px;
+   }
+   .desc1 {
+      height: 500px;
+      border-radius: 20px;
+      padding: 20px;
+      width: 80%;
+   }
+   .px20 {
+      font-size: 18px;
+   }
+   .desc2 {
+      font-size: 18px;
+      padding: 10px;
+   }
+   h1 {
+      font-size: 26px;
+   }
+   #main_content.contact_page {
+      flex-direction: column;
+      padding-top: 65px;
+   }
+   .column {
+      width: auto;
+      gap: 8px;
+   }
+   .photos {
+      width: 40%;
+      height: 80%;
+      border-radius: 50%;
+   }
+   .contact-holder {
+      font-size: 14px;
+      gap: 4px;
+   }
+   .contacts {
+      gap: 10px;
+      padding: 10px;
+   }
+}
+
+
